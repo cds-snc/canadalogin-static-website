@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.10.5](https://github.com/cds-snc/canadalogin-static-website/compare/v1.10.4...v1.10.5) (2026-12-02)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 in /website ([#1072](https://github.com/cds-snc/canadalogin-static-website/issues/1072)) ([87e4ae3](https://github.com/cds-snc/canadalogin-static-website/commit/87e4ae372282bddf47e6aae2beb273d426a5ceac))
+* **deps:** bump qs from 6.15.2 to 6.17.1 in /website ([#1067](https://github.com/cds-snc/canadalogin-static-website/issues/1067)) ([c95d0fd](https://github.com/cds-snc/canadalogin-static-website/commit/c95d0fdb2d143fbefcfcd141d4e6e853102cabad))
+* **deps:** lock file maintenance ([#1063](https://github.com/cds-snc/canadalogin-static-website/issues/1063)) ([49c28e3](https://github.com/cds-snc/canadalogin-static-website/commit/49c28e3f4e5bfa9fdf86ad71b138c650b0c8421d))
+* **deps:** update all minor dependencies ([#1062](https://github.com/cds-snc/canadalogin-static-website/issues/1062)) ([f341b91](https://github.com/cds-snc/canadalogin-static-website/commit/f341b916e6e04c48d335bd9c0aa7d7afef142724))
+* **deps:** update all patch dependencies ([#1069](https://github.com/cds-snc/canadalogin-static-website/issues/1069)) ([1930457](https://github.com/cds-snc/canadalogin-static-website/commit/1930457b75f73a6738b7dfd3cc382e8044717874))
+* **deps:** update dependency prettier to v3.10.1 ([#1071](https://github.com/cds-snc/canadalogin-static-website/issues/1071)) ([0899978](https://github.com/cds-snc/canadalogin-static-website/commit/0899978ca733026e1f351ad4bd222de466ab68de))
+
 ## [1.10.4](https://github.com/cds-snc/canadalogin-static-website/compare/v1.10.3...v1.10.4) (2026-11-03)
 
 
