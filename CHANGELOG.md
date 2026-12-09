@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.10.6](https://github.com/cds-snc/canadalogin-static-website/compare/v1.10.5...v1.10.6) (2026-12-09)
+
+
+### Bug Fixes
+
+* Updated the list styling so OL and UL items inherit their font size ([#1061](https://github.com/cds-snc/canadalogin-static-website/issues/1061)) ([631a6a6](https://github.com/cds-snc/canadalogin-static-website/commit/631a6a6bd6e86d53a569ceeb33a3afaef2949b6e))
+
 ## [1.10.5](https://github.com/cds-snc/canadalogin-static-website/compare/v1.10.4...v1.10.5) (2026-12-02)
 
 
