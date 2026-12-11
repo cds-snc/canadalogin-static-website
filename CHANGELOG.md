@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.10.7](https://github.com/cds-snc/canadalogin-static-website/compare/v1.10.6...v1.10.7) (2026-12-10)
+
+
+### Bug Fixes
+
+* update repository URLs in package.json to reflect correct project name ([#1079](https://github.com/cds-snc/canadalogin-static-website/issues/1079)) ([df69dd8](https://github.com/cds-snc/canadalogin-static-website/commit/df69dd8f7a2e4476414b8396118b6a7e4d543f5e))
+
 ## [1.10.6](https://github.com/cds-snc/canadalogin-static-website/compare/v1.10.5...v1.10.6) (2026-12-09)
 
 
