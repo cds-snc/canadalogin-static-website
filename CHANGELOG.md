@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.10.8](https://github.com/cds-snc/canadalogin-static-website/compare/v1.10.7...v1.10.8) (2026-12-29)
+
+
+### Miscellaneous Chores
+
+* **deps:** update all patch dependencies ([#1085](https://github.com/cds-snc/canadalogin-static-website/issues/1085)) ([f05a74e](https://github.com/cds-snc/canadalogin-static-website/commit/f05a74e00e986550edf664800c0c06050acd08fd))
+* **deps:** update dependency axios to v1.22.0 ([#1082](https://github.com/cds-snc/canadalogin-static-website/issues/1082)) ([ff221e0](https://github.com/cds-snc/canadalogin-static-website/commit/ff221e0951d3c7bc2dffdb4e5f4dceb97c7fcaca))
+* **deps:** update dependency prettier to v3.10.2 ([#1081](https://github.com/cds-snc/canadalogin-static-website/issues/1081)) ([420f40d](https://github.com/cds-snc/canadalogin-static-website/commit/420f40d8c893d7a428e00ab8a67ea85f01ae5429))
+* **deps:** update dependency prettier to v3.10.3 ([#1086](https://github.com/cds-snc/canadalogin-static-website/issues/1086)) ([75ab047](https://github.com/cds-snc/canadalogin-static-website/commit/75ab04727cc8fa74b4597f23fb440437da2bfd43))
+* **deps:** update dependency sass to v1.109.0 ([#1084](https://github.com/cds-snc/canadalogin-static-website/issues/1084)) ([c3a1885](https://github.com/cds-snc/canadalogin-static-website/commit/c3a18852128c1db8a8b3df177877130595a9460b))
+
 ## [1.10.7](https://github.com/cds-snc/canadalogin-static-website/compare/v1.10.6...v1.10.7) (2026-12-10)
 
 
